@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Origami App</title>
+</head>
+<body>
+    <h1>Origami auswählen</h1>
+
+    <ul>
+        {% for key, origami in origamis.items() %}
+            <li>
+                <a href="/origami/{{ key }}">{{ origami.name }}</a>
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
